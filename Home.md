@@ -1,4 +1,4 @@
-> *This page is auto-generated from the repository documentation.*
+> *This page is auto-generated from the repository README.*
 > *Do not edit directly — changes will be overwritten on the next sync.*
 
 # Claude Code Plugins Marketplace
@@ -50,13 +50,13 @@ installed plugins at the start of each session.
 
 | Plugin | Type | Command | Description |
 |--------|------|---------|-------------|
-| [Agent Orchestrator](#agent-orchestrator) | Commands + Hooks | `/orchestrate` | Delegates complex tasks to agent teams with context management |
-| [Design Assistant](#design-assistant) | Commands + Skills | `/design-draft`, `/design-review` | Guided design document authoring and principle-enforced review |
-| [GitHub Repo Manager](#github-repo-manager) | Commands + Skills | `/repo-manager` | Conversational GitHub repo health assessment and maintenance |
-| [Home Assistant Dev](#home-assistant-dev) | Commands + Skills + MCP | varies | Full HA integration development toolkit with 27 skills |
-| [Linux SysAdmin MCP](#linux-sysadmin-mcp) | MCP | ~100 tools | Linux system administration across 15 modules |
-| [Plugin Test Harness](#plugin-test-harness) | MCP | 18 tools | Iterative test/fix/reload loop for plugin development |
-| [Release Pipeline](#release-pipeline) | Commands + Skills | `/release` | Semver releases with pre-flight checks and changelog generation |
+| [Agent Orchestrator]([[Agent-Orchestrator]]) | Commands + Hooks | `/orchestrate` | Delegates complex tasks to agent teams with context management |
+| [Design Assistant]([[Design-Assistant]]) | Commands + Skills | `/design-draft`, `/design-review` | Guided design document authoring and principle-enforced review |
+| [GitHub Repo Manager]([[GitHub-Repo-Manager]]) | Commands + Skills | `/repo-manager` | Conversational GitHub repo health assessment and maintenance |
+| [Home Assistant Dev]([[Home-Assistant-Dev]]) | Commands + Skills + MCP | varies | Full HA integration development toolkit with 27 skills |
+| [Linux SysAdmin MCP]([[Linux-SysAdmin-MCP]]) | MCP | ~100 tools | Linux system administration across 15 modules |
+| [Plugin Test Harness]([[Plugin-Test-Harness]]) | MCP | 18 tools | Iterative test/fix/reload loop for plugin development |
+| [Release Pipeline]([[Release-Pipeline]]) | Commands + Skills | `/release` | Semver releases with pre-flight checks and changelog generation |
 
 ## Principles
 
@@ -285,7 +285,7 @@ These plugins are in development and not yet available in the marketplace.
 ## Plugin Development
 
 This repository also serves as a development workspace for creating new plugins. See
-[CLAUDE.md](https://github.com/L3DigitalNet/Claude-Code-Plugins/blob/main/CLAUDE.md) for architectural guidance and [docs/](docs/) for comprehensive
+[CLAUDE.md](CLAUDE.md) for architectural guidance and [docs/](docs/) for comprehensive
 documentation.
 
 ### Quick Start
@@ -317,13 +317,13 @@ documentation.
 
 ### Documentation
 
-- **[[Plugin-Development]]** - Plugin development guide
-- **[[Marketplaces]]** - Marketplace creation
-- **[[Plugin-Reference]]** - Technical reference
-- **[[Skills]]** - Creating AI-invoked skills
-- **[[Sub-Agents]]** - Custom agent definitions
-- **[[Hooks]]** - Lifecycle event handlers
-- **[[MCP-Servers]]** - MCP server integration
+- **[docs/plugins.md](docs/plugins.md)** - Plugin development guide
+- **[docs/plugin-marketplaces.md](docs/plugin-marketplaces.md)** - Marketplace creation
+- **[docs/plugins-reference.md](docs/plugins-reference.md)** - Technical reference
+- **[docs/skills.md](docs/skills.md)** - Creating AI-invoked skills
+- **[docs/sub-agents.md](docs/sub-agents.md)** - Custom agent definitions
+- **[docs/hooks.md](docs/hooks.md)** - Lifecycle event handlers
+- **[docs/mcp.md](docs/mcp.md)** - MCP server integration
 
 ## Repository Structure
 

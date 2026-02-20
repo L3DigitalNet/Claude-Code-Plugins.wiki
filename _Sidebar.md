@@ -2,20 +2,14 @@
 
 * [[Home]]
 
-**Getting Started**
-* [[Quickstart]]
-* [[Marketplaces]]
-
-**Plugin Development**
-* [[Plugin-Development]]
-* [[Plugin-Reference]]
-* [[Skills]]
-* [[Hooks]]
-* [[Sub-Agents]]
-* [[MCP-Servers]]
-
-**Help**
-* [[Troubleshooting]]
+**Plugins**
+* [[Agent-Orchestrator]]
+* [[Design-Assistant]]
+* [[GitHub-Repo-Manager]]
+* [[Home-Assistant-Dev]]
+* [[Linux-SysAdmin-MCP]]
+* [[Plugin-Test-Harness]]
+* [[Release-Pipeline]]
 
 ---
 *[View source](https://github.com/L3DigitalNet/Claude-Code-Plugins)*
